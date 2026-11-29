@@ -1,11 +1,13 @@
 {
-  "version": "3.5.2",
-  "url": "https://github.com/brad38/allfix-releases/releases/download/v3.5.2/AllFix.exe",
-  "sha256": "EB09F0C11E7913DB460388123DD367D82F9B3D966AB83C906117526FEF99B5F2",
+  "version": "3.6.0",
+  "url": "https://github.com/brad38/allfix-releases/releases/download/v3.6.0/AllFix.exe",
+  "sha256": "E59D52A975AB74F920C16C5A10E6241F8810CF1512F0035BF1BA20F3D09988DF",
   "notes": [
-    "Catálogo atualizado com 122 jogos e 152 projetos.",
-    "Cache local de versões e históricos, sem consultas REST individuais na Loja de Jogos.",
-    "Estimativas de tamanho dos jogos e armazenamento.",
-    "Melhorias no GetAll e no gerenciamento de complementos."
+    "Nova arquitetura modular com SDK 1.8.0.",
+    "Suporte a complementos programáveis com execução limitada.",
+    "Extensão dinâmica da interface e personalização visual.",
+    "Novos serviços de rede, arquivos, eventos e armazenamento.",
+    "Comunicação entre complementos, gerenciamento de permissões e rollback.",
+    "Melhorias na biblioteca e compatibilidade com o GetAll."
   ]
 }
