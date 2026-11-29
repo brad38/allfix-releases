@@ -1,13 +1,9 @@
 {
-  "version": "3.6.0",
-  "url": "https://github.com/brad38/allfix-releases/releases/download/v3.6.0/AllFix.exe",
-  "sha256": "E59D52A975AB74F920C16C5A10E6241F8810CF1512F0035BF1BA20F3D09988DF",
+  "version": "3.6.1",
+  "url": "https://github.com/brad38/allfix-releases/releases/download/v3.6.2/AllFix.exe",
+  "sha256": "E9B3E009349DF31A873BFCF646A631EFE968336507F632EC36389D8D7E9631E9",
   "notes": [
-    "Nova arquitetura modular com SDK 1.8.0.",
-    "Suporte a complementos programáveis com execução limitada.",
-    "Extensão dinâmica da interface e personalização visual.",
-    "Novos serviços de rede, arquivos, eventos e armazenamento.",
-    "Comunicação entre complementos, gerenciamento de permissões e rollback.",
-    "Melhorias na biblioteca e compatibilidade com o GetAll."
+    "SDK 1.9.0 com suporte a páginas de complementos em tela grande.",
+    "Navegação por setas e atalhos de teclado na página ativa do complemento."
   ]
 }
