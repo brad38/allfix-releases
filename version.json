@@ -1,8 +1,11 @@
 {
-  "version": "3.0.0",
-  "url": "https://github.com/brad38/allfix-releases/releases/download/v3.0.0/AllFix.exe",
-  "sha256": "B52C9FB8DA4D8EEEA7704F67A75EE0732B87943BBBE92593233CF7BA8C8C4298",
+  "version": "3.5.2",
+  "url": "https://github.com/brad38/allfix-releases/releases/download/v3.5.2/AllFix.exe",
+  "sha256": "EB09F0C11E7913DB460388123DD367D82F9B3D966AB83C906117526FEF99B5F2",
   "notes": [
-    "AllFix v3.0.0."
+    "Catálogo atualizado com 122 jogos e 152 projetos.",
+    "Cache local de versões e históricos, sem consultas REST individuais na Loja de Jogos.",
+    "Estimativas de tamanho dos jogos e armazenamento.",
+    "Melhorias no GetAll e no gerenciamento de complementos."
   ]
 }
