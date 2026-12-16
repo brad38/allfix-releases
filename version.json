@@ -1,9 +1,13 @@
 {
-  "version": "3.6.1",
+  "version": "3.6.2",
   "url": "https://github.com/brad38/allfix-releases/releases/download/v3.6.2/AllFix.exe",
-  "sha256": "E9B3E009349DF31A873BFCF646A631EFE968336507F632EC36389D8D7E9631E9",
+  "sha256": "7CF6D013A33F3D6C0F3C7F1541F1A62159EA1101CE2F9244FC034F6535CEA5FE",
   "notes": [
-    "SDK 1.9.0 com suporte a páginas de complementos em tela grande.",
-    "Navegação por setas e atalhos de teclado na página ativa do complemento."
+    "Tela inicial redesenhada, com novos acessos à Experiência All-Fix e à Loja.",
+    "Novos diálogos de atualização e remoção de fix.",
+    "Busca online aprimorada para subtítulos, siglas e pontuação.",
+    "A biblioteca atualiza o estado do fix após uma reinstalação pela Steam.",
+    "Importação de mídia original com escolha da pasta de preparação e cache.",
+    "O executável de produção solicita administrador pelo UAC."
   ]
 }
