@@ -1,13 +1,10 @@
 {
-  "version": "3.6.2",
-  "url": "https://github.com/brad38/allfix-releases/releases/download/v3.6.2/AllFix.exe",
-  "sha256": "7CF6D013A33F3D6C0F3C7F1541F1A62159EA1101CE2F9244FC034F6535CEA5FE",
+  "version": "3.6.3",
+  "url": "https://github.com/brad38/allfix-releases/releases/download/v.3.6.3/AllFix.exe",
+  "sha256": "0AEC52350553DFD8EB48F8EE4B715BBB0A25FB752BE33803F25AB7EB7FAFDCF0",
   "notes": [
-    "Tela inicial redesenhada, com novos acessos à Experiência All-Fix e à Loja.",
-    "Novos diálogos de atualização e remoção de fix.",
-    "Busca online aprimorada para subtítulos, siglas e pontuação.",
-    "A biblioteca atualiza o estado do fix após uma reinstalação pela Steam.",
-    "Importação de mídia original com escolha da pasta de preparação e cache.",
-    "O executável de produção solicita administrador pelo UAC."
+    "Correção da verificação automática de fixes ao abrir a biblioteca.",
+    "Nova tentativa automática quando o servidor limita as consultas.",
+    "Correção do estado do fix após reinstalar jogos pela Steam."
   ]
 }
